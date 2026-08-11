@@ -1,0 +1,546 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Employee Admin Tool</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="breadcrumbs">
+      <span class="icon">&#187;&#187;&#187;</span>
+      <span
+        >Admin-Tool / Employee / Employees /
+        <strong>Create-Update</strong></span
+      >
+    </div>
+
+    <div class="tabs">
+      <button class="tab-btn">Basic</button>
+    </div>
+
+    <div class="form-container">
+      <div class="accordion-section">
+        <div class="accordion-header">
+          <span class="caret">&#9650;</span> Personal
+        </div>
+        <div class="accordion-body">
+          <div class="grid-4">
+            <div class="form-group">
+              <label>Title</label>
+              <select class="form-control">
+                <option>Please Select</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>First Name<span class="required">*</span></label>
+              <input
+                type="text"
+                class="form-control"
+                placeholder="Please Enter"
+              />
+            </div>
+            <div class="form-group">
+              <label>Last Name<span class="required">*</span></label>
+              <input
+                type="text"
+                class="form-control"
+                placeholder="Please Enter"
+              />
+            </div>
+            <div class="form-group">
+              <label>Full Name</label>
+              <input
+                type="text"
+                class="form-control"
+                placeholder="Please Enter"
+              />
+            </div>
+          </div>
+
+          <div class="grid-4">
+            <div class="form-group">
+              <label>Father Name</label>
+              <input
+                type="text"
+                class="form-control"
+                placeholder="Please Enter"
+              />
+            </div>
+            <div class="form-group">
+              <label>Husband Name</label>
+              <input
+                type="text"
+                class="form-control"
+                placeholder="Please Enter"
+              />
+            </div>
+            <div class="form-group">
+              <label>Gender</label>
+              <select class="form-control">
+                <option>Please Select</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Marital Status</label>
+              <select class="form-control">
+                <option>Please Select</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="grid-4">
+            <div class="form-group">
+              <label>Email</label>
+              <input
+                type="email"
+                class="form-control"
+                placeholder="Please Enter"
+              />
+            </div>
+            <div class="form-group">
+              <label>Phone</label>
+              <input
+                type="text"
+                class="form-control"
+                placeholder="Please Enter"
+              />
+            </div>
+            <div class="form-group">
+              <label>Employee Code<span class="required">*</span></label>
+              <input
+                type="text"
+                class="form-control"
+                placeholder="Please Enter"
+              />
+            </div>
+            <div class="form-group">
+              <label>Employee Status<span class="required">*</span></label>
+              <select class="form-control">
+                <option>Please Select</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="grid-4">
+            <div class="form-group">
+              <label>Emergency Contact Number</label>
+              <input
+                type="text"
+                class="form-control"
+                placeholder="Please Enter"
+              />
+            </div>
+            <div class="form-group">
+              <label>Tag</label>
+              <select class="form-control">
+                <option>Please Select</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="dropzone-container">
+            <div class="form-group">
+              <label>Profile Picture<span class="required">*</span></label>
+              <div class="dropzone">Click or drag files to upload</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="accordion-section">
+        <div class="accordion-header">
+          <span class="caret">&#9650;</span> General
+        </div>
+        <div class="accordion-body">
+          <!-- Row 1 -->
+          <div class="grid-4">
+            <div class="form-group">
+              <label>Date of Birth</label>
+              <input type="date" class="form-control" />
+            </div>
+            <div class="form-group">
+              <label>Place of Birth</label>
+              <input
+                type="text"
+                class="form-control"
+                placeholder="Please Enter"
+              />
+            </div>
+            <div class="form-group">
+              <label>Blood Positive</label>
+              <select class="form-control">
+                <option>Please Select</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Religion</label>
+              <select class="form-control">
+                <option>Please Select</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="grid-4">
+            <div class="form-group">
+              <label>CNIC<span class="required">*</span></label>
+              <input
+                type="text"
+                class="form-control"
+                placeholder="Please Enter"
+              />
+            </div>
+            <div class="form-group">
+              <label>CNIC Issue Date</label>
+              <input type="date" class="form-control" />
+            </div>
+            <div class="form-group">
+              <label>CNIC Expiry Date</label>
+              <input type="date" class="form-control" />
+            </div>
+            <div class="form-group">
+              <label>Family Code</label>
+              <input
+                type="text"
+                class="form-control"
+                placeholder="Please Enter"
+              />
+            </div>
+          </div>
+
+          <div class="grid-4">
+            <div class="form-group">
+              <label>Passport Number</label>
+              <input
+                type="text"
+                class="form-control"
+                placeholder="Please Enter"
+              />
+            </div>
+            <div class="form-group">
+              <label>Place of Issue</label>
+              <input
+                type="text"
+                class="form-control"
+                placeholder="Please Enter"
+              />
+            </div>
+            <div class="form-group">
+              <label>Passport Issue Date</label>
+              <input type="date" class="form-control" />
+            </div>
+            <div class="form-group">
+              <label>Passport Expiry Date</label>
+              <input type="date" class="form-control" />
+            </div>
+          </div>
+
+          <div class="grid-4">
+            <div class="form-group">
+              <label>Driving License Number</label>
+              <input
+                type="text"
+                class="form-control"
+                placeholder="Please Enter"
+              />
+            </div>
+            <div class="form-group">
+              <label>Nationality</label>
+              <select class="form-control">
+                <option>Please Select</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Country</label>
+              <select class="form-control">
+                <option>Please Select</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>State</label>
+              <select class="form-control">
+                <option>Please Select</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="grid-4">
+            <div class="form-group">
+              <label>Base Town</label>
+              <select class="form-control">
+                <option>Please Select</option>
+              </select>
+            </div>
+            <div class="form-group col-span-3">
+              <label>Address</label>
+              <textarea
+                class="form-control"
+                rows="1"
+                placeholder="Please Enter"
+              ></textarea>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="accordion-section">
+        <div class="accordion-header">
+          <span class="caret">&#9650;</span> Company
+        </div>
+        <div class="accordion-body">
+          <div class="grid-3">
+            <div class="form-group">
+              <label>Section</label>
+              <select class="form-control">
+                <option>Please Select</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Sub Section</label>
+              <select class="form-control">
+                <option>Please Select</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Designation<span class="required">*</span></label>
+              <select class="form-control">
+                <option>Please Select</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="grid-5">
+            <div class="form-group">
+              <label>Grade<span class="required">*</span></label>
+              <select class="form-control">
+                <option>Please Select</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Grade Type<span class="required">*</span></label>
+              <input
+                type="text"
+                class="form-control"
+                value="Grade Type"
+                readonly
+              />
+            </div>
+            <div class="form-group">
+              <label>Date of Joining<span class="required">*</span></label>
+              <input type="date" class="form-control" />
+            </div>
+            <div class="form-group">
+              <label>Date of Confirmation</label>
+              <input type="date" class="form-control" />
+            </div>
+            <div class="form-group">
+              <label>NTN Number</label>
+              <input
+                type="text"
+                class="form-control"
+                placeholder="Please Enter"
+              />
+            </div>
+          </div>
+
+          <div class="grid-3">
+            <div class="form-group">
+              <label>Employee Type<span class="required">*</span></label>
+              <select class="form-control">
+                <option>Please Select</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Report To</label>
+              <select class="form-control">
+                <option>Please Select</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Skill</label>
+              <select class="form-control">
+                <option>Please Select</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="dropzone-container">
+            <div class="form-group">
+              <label
+                >Employee Digital Signature<span class="required"
+                  >*</span
+                ></label
+              >
+              <div class="dropzone">Click or drag files to upload</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="accordion-section">
+        <div class="accordion-header collapsed">
+          <span class="caret">&#9660;</span> EOBI
+        </div>
+        <div class="accordion-body" style="display: none">
+          <div class="grid-4">
+            <div class="form-group">
+              <label>EOBI Status</label>
+              <select class="form-control">
+                <option>Please Select</option>
+                <option>Registered</option>
+                <option>Not Registered</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>EOBI Number</label>
+              <input
+                type="text"
+                class="form-control"
+                placeholder="Please Enter"
+              />
+            </div>
+            <div class="form-group">
+              <label>EOBI Registration Date</label>
+              <input type="date" class="form-control" />
+            </div>
+            <div class="form-group">
+              <label>EOBI Expiry Date</label>
+              <input type="date" class="form-control" />
+            </div>
+          </div>
+          <div class="grid-4">
+            <div class="form-group">
+              <label>Employee Contribution (%)</label>
+              <input type="number" class="form-control" placeholder="0.00" />
+            </div>
+            <div class="form-group">
+              <label>Employer Contribution (%)</label>
+              <input type="number" class="form-control" placeholder="0.00" />
+            </div>
+            <div class="form-group col-span-2">
+              <label>EOBI Remarks</label>
+              <input
+                type="text"
+                class="form-control"
+                placeholder="Please Enter"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="accordion-section">
+        <div class="accordion-header collapsed">
+          <span class="caret">&#9660;</span> Social Security
+        </div>
+        <div class="accordion-body" style="display: none">
+          <div class="grid-4">
+            <div class="form-group">
+              <label>Social Security Status</label>
+              <select class="form-control">
+                <option>Please Select</option>
+                <option>Active</option>
+                <option>Inactive</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Social Security Number</label>
+              <input
+                type="text"
+                class="form-control"
+                placeholder="Please Enter"
+              />
+            </div>
+            <div class="form-group">
+              <label>Registration Date</label>
+              <input type="date" class="form-control" />
+            </div>
+            <div class="form-group">
+              <label>Dispensary / Hospital Name</label>
+              <input
+                type="text"
+                class="form-control"
+                placeholder="Please Enter"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="accordion-section">
+        <div class="accordion-header collapsed">
+          <span class="caret">&#9660;</span> Visiting Card
+        </div>
+        <div class="accordion-body" style="display: none">
+          <div class="grid-4">
+            <div class="form-group">
+              <label>Visiting Card Required?</label>
+              <select class="form-control">
+                <option>Please Select</option>
+                <option>Yes</option>
+                <option>No</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Card Title / Name</label>
+              <input
+                type="text"
+                class="form-control"
+                placeholder="Please Enter"
+              />
+            </div>
+            <div class="form-group">
+              <label>Designation on Card</label>
+              <input
+                type="text"
+                class="form-control"
+                placeholder="Please Enter"
+              />
+            </div>
+            <div class="form-group">
+              <label>Department on Card</label>
+              <input
+                type="text"
+                class="form-control"
+                placeholder="Please Enter"
+              />
+            </div>
+          </div>
+          <div class="grid-4">
+            <div class="form-group">
+              <label>Mobile Number (Card)</label>
+              <input
+                type="text"
+                class="form-control"
+                placeholder="+92 XXX XXXXXXX"
+              />
+            </div>
+            <div class="form-group">
+              <label>Email Address (Card)</label>
+              <input
+                type="email"
+                class="form-control"
+                placeholder="name@company.com"
+              />
+            </div>
+            <div class="form-group col-span-2">
+              <label>Office Address (Card)</label>
+              <input
+                type="text"
+                class="form-control"
+                placeholder="Please Enter"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="actions">
+      <button class="btn btn-cancel">Cancel</button>
+      <button class="btn btn-save">Save</button>
+    </div>
+
+    <script src="main.js"></script>
+  </body>
+</html>
