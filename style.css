@@ -35,6 +35,7 @@ body {
   align-items: center;
   gap: 6px;
 }
+
 .breadcrumbs span.icon {
   color: var(--border-color);
   font-weight: bold;
@@ -45,6 +46,7 @@ body {
   border-bottom: 1px solid var(--border-light);
   margin-bottom: 16px;
 }
+
 .tab-btn {
   background: var(--bg-card);
   border: 1px solid var(--border-light);
@@ -78,6 +80,7 @@ body {
   border-radius: 6px;
   overflow: hidden;
   background: var(--bg-card);
+  margin-bottom: 16px;
 }
 
 .accordion-header {
@@ -91,22 +94,27 @@ body {
   gap: 8px;
   cursor: pointer;
   user-select: none;
+  transition: background-color 0.15s ease;
+}
+
+.accordion-header:hover {
+  background-color: var(--primary-yellow-hover);
+}
+
+.accordion-header.collapsed {
+  border-radius: 4px;
 }
 
 .accordion-header .caret {
-  font-size: 12px;
-  transition: transform 0.2s ease;
+  font-size: 11px;
+  display: inline-block;
+  width: 14px;
 }
 
 .accordion-body {
   padding: 20px 16px;
-}
-
-.grid-4 {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 16px;
-  margin-bottom: 16px;
+  border-top: 1px solid var(--border-light);
+  background-color: var(--bg-card);
 }
 
 .grid-3 {
@@ -116,11 +124,28 @@ body {
   margin-bottom: 16px;
 }
 
+.grid-4 {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
 .grid-5 {
   display: grid;
   grid-template-columns: repeat(5, 1fr);
   gap: 16px;
   margin-bottom: 16px;
+}
+
+.grid-3:last-child,
+.grid-4:last-child,
+.grid-5:last-child {
+  margin-bottom: 0;
+}
+
+.col-span-2 {
+  grid-column: span 2;
 }
 
 .col-span-3 {
@@ -152,18 +177,18 @@ body {
   border-radius: 4px;
   font-size: 13px;
   color: var(--text-main);
-  background-color: #fff;
+  background-color: var(--bg-card);
   outline: none;
   transition: border-color 0.15s ease;
 }
 
 .form-control:focus {
-  border-color: #888;
+  border-color: var(--text-muted);
 }
 
 .form-control[readonly] {
   background-color: #f3f4f6;
-  color: #6b7280;
+  color: var(--text-muted);
 }
 
 textarea.form-control {
@@ -176,6 +201,7 @@ textarea.form-control {
 .dropzone-container {
   margin-top: 8px;
 }
+
 .dropzone {
   border: 1px dashed #c7d2fe;
   border-left: 4px solid #374151;
@@ -190,12 +216,9 @@ textarea.form-control {
   cursor: pointer;
   transition: background-color 0.15s ease;
 }
+
 .dropzone:hover {
   background-color: #f3f4f6;
-}
-
-.accordion-header.collapsed {
-  border-radius: 4px;
 }
 
 .actions {
@@ -228,7 +251,6 @@ textarea.form-control {
   color: #fff;
 }
 
-/* --- Responsive --- */
 @media (max-width: 1280px) {
   .grid-5 {
     grid-template-columns: repeat(3, 1fr);
@@ -236,8 +258,8 @@ textarea.form-control {
 }
 
 @media (max-width: 1024px) {
-  .grid-4,
   .grid-3,
+  .grid-4,
   .grid-5 {
     grid-template-columns: repeat(2, 1fr);
   }
@@ -247,118 +269,13 @@ textarea.form-control {
 }
 
 @media (max-width: 640px) {
-  .grid-4,
   .grid-3,
+  .grid-4,
   .grid-5 {
     grid-template-columns: 1fr;
   }
+  .col-span-2,
   .col-span-3 {
-    grid-column: span 1;
-  }
-}
-
-
-
-.accordion-section {
-  border: 1px solid #e5e7eb;
-  border-radius: 6px;
-  margin-bottom: 16px;
-  background: #ffffff;
-  overflow: hidden;
-}
-
-.accordion-header {
-  background-color: #fbc024;
-  color: #333333;
-  padding: 10px 16px;
-  font-weight: 600;
-  font-size: 14px;
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  cursor: pointer;
-  user-select: none;
-  transition: background-color 0.15s ease;
-}
-
-.accordion-header:hover {
-  background-color: #e0aa1f;
-}
-
-.accordion-header.collapsed {
-  border-radius: 4px;
-}
-
-.accordion-header .caret {
-  font-size: 11px;
-  display: inline-block;
-  width: 14px;
-}
-
-.accordion-body {
-  padding: 20px 16px;
-  border-top: 1px solid #e5e7eb;
-  background-color: #ffffff;
-}
-
-.grid-4 {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 16px;
-  margin-bottom: 16px;
-}
-
-.grid-4:last-child {
-  margin-bottom: 0;
-}
-
-.col-span-2 {
-  grid-column: span 2;
-}
-
-.form-group {
-  display: flex;
-  flex-direction: column;
-  gap: 6px;
-}
-
-.form-group label {
-  font-size: 12px;
-  font-weight: 600;
-  color: #333333;
-}
-
-.form-control {
-  width: 100%;
-  height: 36px;
-  padding: 0 12px;
-  border: 1px solid #d1d5db;
-  border-radius: 4px;
-  font-size: 13px;
-  color: #333333;
-  background-color: #ffffff;
-  outline: none;
-  transition: border-color 0.15s ease;
-}
-
-.form-control:focus {
-  border-color: #6b7280;
-}
-
-@media (max-width: 1024px) {
-  .grid-4 {
-    grid-template-columns: repeat(2, 1fr);
-  }
-  .col-span-2 {
-    grid-column: span 2;
-  }
-}
-
-@media (max-width: 640px) {
-  .grid-4 {
-    grid-template-columns: 1fr;
-  }
-  .col-span-2 {
     grid-column: span 1;
   }
 }
